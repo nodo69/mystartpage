@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Start Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">My Start Page</div>
+    <div class="page-controls">
+      <select id="pageSelect"></select>
+      <button id="addPageBtn">+ Page</button>
+      <button id="renamePageBtn">Rename</button>
+      <button id="deletePageBtn">Delete</button>
+    </div>
+      <!-- New search box -->
+   <div class="search-box">
+     <input
+      type="text"
+      id="searchInput"
+      placeholder="Search links..."
+      autocomplete="off"
+     />
+   </div>
+
+  <div class="data-controls">
+    <button id="addGroupBtn">+ Group</button>
+    <button id="exportBtn">Export</button>
+    <button id="importBtn">Import</button>
+    <input type="file" id="importFileInput" accept="application/json" hidden />
+  </div>
+</header>
+
+<main id="groupsContainer" class="groups-container">
+  <!-- Groups will be rendered here -->
+</main>
+
+
+
+
+  <!-- Simple modal for adding/editing group and link -->
+<div id="modalOverlay" class="modal-overlay hidden">
+  <div class="modal">
+    <h2 id="modalTitle"></h2>
+    <form id="modalForm">
+      <div class="form-field" id="field-title">
+        <input type="text" id="inputTitle" placeholder="Group name" />
+      </div>
+      <div class="form-field" id="field-label">
+        <input type="text" id="inputLabel" placeholder="Link label" />
+      </div>
+      <div class="form-field" id="field-url">
+        <input type="text" id="inputUrl" placeholder="URL e.g. https://example.com" />
+      </div>
+      <div class="form-field" id="field-tab-name">
+        <input type="text" id="inputTabName" placeholder="Tab name e.g. News.com.au" />
+      </div>
+      <div class="form-field" id="field-tab-url">
+        <input type="text" id="inputTabUrl" placeholder="Site URL e.g. https://www.news.com.au" />
+      </div>
+      <div id="feedDetectStatus" style="font-size:12px; color:#6b7280; margin-bottom:6px; display:none;"></div>
+      <div class="modal-actions">
+        <button type="submit">Save</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+
+        <div class="modal-actions">
+          <button type="submit">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="app2.js"></script>
+</body>
+</html>
